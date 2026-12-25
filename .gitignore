@@ -1,0 +1,8 @@
+auth.json
+.env
+.env.*
+*.log
+*.db
+*.db-shm
+*.db-wal
+sessions/
