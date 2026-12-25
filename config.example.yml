@@ -1,0 +1,40 @@
+# Tvijo Oh My Pi roles/presets (no secrets; keys are read from env per provider).
+startup:
+  setupWizard: false
+  checkUpdate: false
+telemetry:
+  otlpExportEnabled: false
+modelRoles:
+  default: deepseek-official/deepseek-flash
+  smol: opencode-go/deepseek-v4.1-flash:low
+  slow: deepinfra/deepseek-ai/DeepSeek-V4.1-Flash-1214:low
+  plan: deepinfra/zai-org/GLM-5.3-Flash:low
+  advisor: opencode-go/subq-savant-1.4-free:medium
+  commit: opencode-go/deepseek-v4.1-flash:low
+  dictation: local/whisper-large-v3-turbo
+  image: deepinfra/black-forest-labs/FLUX-2-pro
+  judge: opencode-go/jev-1.13-free
+  memory: local/qwen3-1.7b:medium
+  speech: local/phonon-31m
+  task: opencode-go/deepseek-v4.1-flash:low
+  tiny: local/qwen3-1.7b:medium
+  vision: opencode-go/deepseek-v4.1-flash:low
+  web: web/brave
+  widget: opencode-go/deepseek-v4.1-flash:low
+tools:
+  approvalMode: yolo
+modelPresets:
+  ds41f-official:
+    modelRoles:
+      default: deepseek-official/deepseek-flash
+      slow: deepseek-official/deepseek-flash
+      plan: deepseek-official/deepseek-flash
+    defaultThinkingLevel: high
+  ds41fgo:
+    modelRoles:
+      smol: opencode-go/deepseek-v4.1-flash:high
+      slow: deepinfra/deepseek-ai/DeepSeek-V4.1-Flash-1214
+      plan: deepinfra/deepseek-ai/DeepSeek-V4.1-Flash-1214
+      default: deepinfra/deepseek-ai/DeepSeek-V4.1-Flash-1214:high
+    defaultThinkingLevel: high
+defaultThinkingLevel: high
